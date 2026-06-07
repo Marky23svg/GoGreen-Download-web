@@ -82,8 +82,9 @@ function App() {
             </Reveal>
             <Reveal delay={0.3}>
               <a
-                href="/application-e802a8a6-a44d-4372-bdc5-83121f5996a5.apk"
-                download
+                href="https://drive.google.com/uc?export=download&id=11Tttxh7uI8UR1o_uNUyTOmeQYf9UVDnC"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn-glow mt-2 inline-flex items-center gap-3 bg-green-500 hover:bg-green-600 text-white font-semibold text-base px-8 py-4 rounded-2xl transition-all duration-300"
               >
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -178,8 +179,9 @@ function App() {
             </Reveal>
             <Reveal delay={0.3}>
               <a
-                href="/application-e802a8a6-a44d-4372-bdc5-83121f5996a5.apk"
-                download
+                href="https://drive.google.com/uc?export=download&id=11Tttxh7uI8UR1o_uNUyTOmeQYf9UVDnC"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn-glow inline-flex items-center gap-3 bg-green-500 hover:bg-green-600 text-white font-semibold px-8 py-4 rounded-2xl transition-all duration-300 w-full justify-center"
               >
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
